@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LSUIElement</key>
+	<true/>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Ollo 需要读取正在播放的音乐音频流，以驱动刘海右侧的实时音频波纹。</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Ollo 需要访问你的日历，以便在灵动岛主页中展示当日日程。</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Ollo 需要访问你的日历，以便在灵动岛主页中展示当日日程。</string>
+</dict>
+</plist>
